@@ -19,5 +19,9 @@ let package = Package(
             name: "eScanner",
             dependencies: ["ScanCore", "ScanCapture", "ScanEnhance", "ScanRecognize", "ScanExport", "ScanExtract"]
         ),
+        .testTarget(
+            name: "ScanEngineTests",
+            dependencies: ["ScanCore", "ScanCapture", "ScanEnhance", "ScanRecognize", "ScanExport", "ScanExtract"]
+        ),
     ]
 )
