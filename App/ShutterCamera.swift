@@ -29,7 +29,7 @@ final class ShutterCamera: NSObject {
     nonisolated(unsafe) let session = AVCaptureSession()
 
     private let photoOutput = AVCapturePhotoOutput()
-    private let sessionQueue = DispatchQueue(label: "scanner.session")
+    private let sessionQueue = DispatchQueue(label: "escanner.session")
     private var isCapturing = false
     @ObservationIgnored private var device: AVCaptureDevice?
 

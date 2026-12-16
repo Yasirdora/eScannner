@@ -15,8 +15,8 @@
 
 /* Begin PBXFileReference section */
 		47D94B4A0B6065B7390DCC40 /* QuickStart.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QuickStart.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7033CC8CFAB7FB6931185D9D /* escanner */ = {isa = PBXFileReference; lastKnownFileType = folder; name = escanner; path = ../..; sourceTree = SOURCE_ROOT; };
 		824BAD6ED078484328FD1F62 /* SampleBill.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = SampleBill.jpg; sourceTree = "<group>"; };
-		8601DF6F28D9D3C0C99B3395 /* scan */ = {isa = PBXFileReference; lastKnownFileType = folder; name = scan; path = ../..; sourceTree = SOURCE_ROOT; };
 		C221EEBECF8E3F0562769489 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		C626AC63359637515520BDF5 /* QuickStartApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -44,7 +44,7 @@
 		4369C1BA5E6371CBB83CF5DD /* Packages */ = {
 			isa = PBXGroup;
 			children = (
-				8601DF6F28D9D3C0C99B3395 /* scan */,
+				7033CC8CFAB7FB6931185D9D /* escanner */,
 			);
 			name = Packages;
 			sourceTree = "<group>";

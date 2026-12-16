@@ -243,7 +243,7 @@ func exportWritesEveryPage() async throws {
         try await scanner.scan(try knownPage("receipt-clean")),
         try await scanner.scan(try knownPage("receipt")),
     ]
-    let url = FileManager.default.temporaryDirectory.appendingPathComponent("scanner-\(UUID().uuidString).pdf")
+    let url = FileManager.default.temporaryDirectory.appendingPathComponent("escanner-\(UUID().uuidString).pdf")
     defer { try? FileManager.default.removeItem(at: url) }
 
     try scanner.exportPDF(pages, to: url, title: "Two receipts")
@@ -261,7 +261,7 @@ func exportWritesEveryPage() async throws {
 func exportRefusesNoPages() throws {
     // The PDF writer underneath produces one blank page for an empty list,
     // which looks like a scan that lost its content.
-    let url = FileManager.default.temporaryDirectory.appendingPathComponent("scanner-\(UUID().uuidString).pdf")
+    let url = FileManager.default.temporaryDirectory.appendingPathComponent("escanner-\(UUID().uuidString).pdf")
     #expect(throws: ScanError.noPages) {
         try DocumentScanner().exportPDF([], to: url)
     }

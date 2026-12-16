@@ -44,12 +44,12 @@ func metadataIsWritten() throws {
     try SearchablePDFBuilder().write(
         pages: [page(saying: "RECEIPT")],
         to: url,
-        metadata: .init(title: "Northgate receipt", author: "Scanner")
+        metadata: .init(title: "Northgate receipt", author: "eScanner")
     )
 
     let attributes = try #require(PDFDocument(url: url)?.documentAttributes)
     #expect(attributes[PDFDocumentAttribute.titleAttribute] as? String == "Northgate receipt")
-    #expect(attributes[PDFDocumentAttribute.authorAttribute] as? String == "Scanner")
+    #expect(attributes[PDFDocumentAttribute.authorAttribute] as? String == "eScanner")
 }
 
 @Test("Page size follows the image and the capture resolution")

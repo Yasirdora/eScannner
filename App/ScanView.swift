@@ -51,7 +51,7 @@ struct ScanView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle("Scanner")
+                .navigationTitle("eScanner")
                 .toolbar {
                     topBar
                     bottomBar
@@ -344,10 +344,10 @@ struct ScanView: View {
     #if DEBUG
     /// Drives a flow without fingers, so screens can be exercised in the
     /// simulator — which has no camera and cannot be tapped headlessly. Set
-    /// `SCANNER_DEMO` to comma-separated tokens: `import:<path>`,
+    /// `ESCANNER_DEMO` to comma-separated tokens: `import:<path>`,
     /// `crop:<path>`, `smallitem`, `viewer`.
     private func runDemoIfRequested() async {
-        guard let spec = ProcessInfo.processInfo.environment["SCANNER_DEMO"] else { return }
+        guard let spec = ProcessInfo.processInfo.environment["ESCANNER_DEMO"] else { return }
         var openViewer = false
 
         for token in spec.split(separator: ",").map(String.init) {

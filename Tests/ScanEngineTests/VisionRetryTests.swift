@@ -15,7 +15,7 @@ private enum ModelRuntimeError: Error {
     /// Seen three times in one full `swift test` on a loaded Mac; the same
     /// test passed alone and in quiet runs.
     static let streamFailed = e5rtError("e5rt_stream_completion_handler call failed", 10)
-    /// Seen on the same Mac under load in another project's text reading. It
+    /// Seen on the same Mac under load during text reading. It
     /// took about 15 seconds each time and failed again on every retry.
     static let operationNotCreated = e5rtError(
         "e5rt_execution_stream_operation_create_precompiled_compute_operation_with_options call failed", 13

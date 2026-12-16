@@ -1,6 +1,6 @@
-name: Scanner
+name: eScanner
 options:
-  bundleIdPrefix: com.amirdora
+  bundleIdPrefix: com.yasirdora
   deploymentTarget:
     iOS: "26.0"
   createIntermediateGroups: true
@@ -10,7 +10,7 @@ packages:
     path: .
 
 targets:
-  Scanner:
+  eScanner:
     type: application
     platform: iOS
     sources:
@@ -18,9 +18,10 @@ targets:
     dependencies:
       - package: ScanEngine
         product: ScanEngine
+    scheme: {}
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.amirdora.scanner
+        PRODUCT_BUNDLE_IDENTIFIER: com.yasirdora.escanner
         MARKETING_VERSION: "0.1"
         CURRENT_PROJECT_VERSION: "1"
         GENERATE_INFOPLIST_FILE: YES
@@ -28,7 +29,7 @@ targets:
         CODE_SIGN_STYLE: Automatic
         SWIFT_VERSION: "6.0"
         TARGETED_DEVICE_FAMILY: "1,2"
-        INFOPLIST_KEY_CFBundleDisplayName: Scanner
+        INFOPLIST_KEY_CFBundleDisplayName: eScanner
         INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: Saved scans can be added to your photo library.
         INFOPLIST_KEY_NSCameraUsageDescription: The camera is used to photograph documents you scan. Pages are processed entirely on this device.
         INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Photos you choose are processed entirely on this device.

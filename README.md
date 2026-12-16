@@ -1,4 +1,4 @@
-# Scanner
+# eScanner
 
 [![CI](https://github.com/Yasirdora/eScanner/actions/workflows/ci.yml/badge.svg)](https://github.com/Yasirdora/eScanner/actions/workflows/ci.yml)
 
@@ -103,9 +103,7 @@ Vision does not report IBANs, so the engine finds them itself. It keeps only
 those that fit their country's format in the IBAN registry (a German IBAN is
 "DE", two check digits and 18 digits) and whose ISO 13616 check digits hold.
 Together, the two catch every single misread character in a German IBAN, and
-every character lost or doubled, but not every mistake (see Known limits). [eDraft](https://apps.apple.com/app/edraft/id6816992261), my
-screenwriting app on the App Store, scans paper scripts with the same Vision
-document recognition and the same invisible PDF text layer.
+every character lost or doubled, but not every mistake (see Known limits).
 
 One thing Vision gets wrong here is kept visible as a known-issue test: on
 the flat bill, data detection reads the quantity and the amount "4  340,00 €"
@@ -183,7 +181,7 @@ swift run eScanner auto Fixtures/real/7794.png --out /tmp/scan   # photo → sea
 
 `swift run eScanner` with no arguments lists every command.
 
-The app: open `Scanner.xcodeproj` and run the **Scanner** scheme. The project
+The app: open `eScanner.xcodeproj` and run the **eScanner** scheme. The project
 is generated from `project.yml` with [XcodeGen](https://github.com/yonaskolb/XcodeGen)
 (`xcodegen generate`).
 
@@ -276,9 +274,9 @@ Docs/images/      README images, made with eScanner synth, auto and process
   photo, and there the card is the right answer.
 - On a very busy machine, Vision's model runtime sometimes fails a request.
   When it fails with `e5rt_stream_completion_handler call failed`, the engine
-  runs the request again, up to twice. Any other failure is passed on at once.
-  One of them, seen under load in another project, took about 15 seconds and
-  failed again on every retry.
+  runs the request again, up to twice. Any other failure is passed on at once:
+  the runtime's other failure under load takes about 15 seconds and fails again
+  on every retry.
 - The app does not use the live tracker and auto-capture rules yet; they are
   tested engine features.
 - Curved pages, such as an open book, are not flattened. Only perspective is

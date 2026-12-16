@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01EEEDF3FA4606EFC3CA6320 /* PageCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798477CAAD42CBBE7A2FE1D3 /* PageCard.swift */; };
+		26D8EF7FF1656302293DF4D5 /* ShutterCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D9724441BD00C285D26190 /* ShutterCameraView.swift */; };
+		3959FB3EEFFB5470986DAA41 /* ScanEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 6401E1F996D0C39814567BC5 /* ScanEngine */; };
+		54F26FE21DE343AA8524F653 /* ShutterCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0199F4573F42543FE50A8DD1 /* ShutterCamera.swift */; };
+		642BE83253C904FCAFDA7C28 /* DocumentCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAFCDE60F625B2458277D7A9 /* DocumentCamera.swift */; };
+		64B75BF2097689A8AE2A0738 /* CropEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22255F36D0287713D31B7497 /* CropEditor.swift */; };
+		A33E1476C4857F0CA578972B /* ScanPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02131D28C53B468C7798E30 /* ScanPipeline.swift */; };
+		B58A1AFACAED98A71E426AED /* PageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88D915488FEC5AE3FC28E058 /* PageRenderer.swift */; };
+		B7D2B0DCF2F4BAF56C643110 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DA5EB5E3062ED6F3638132A /* Assets.xcassets */; };
+		BE4FF6DBE3E54F3F216E629C /* PageViewerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E3E2300D50672A5EE7A23A2 /* PageViewerScreen.swift */; };
+		D6D58A2E1C15100C97F2EC60 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DBC637C824F914D3C41037 /* ScanView.swift */; };
+		DA4EDDFCE74A538440F9685C /* PageViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A9468FA83263204B5D060B /* PageViewer.swift */; };
+		F80E6548A3DB31909BC2AFD6 /* eScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2007402D3F0EA1C7883CDAD /* eScannerApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0199F4573F42543FE50A8DD1 /* ShutterCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShutterCamera.swift; sourceTree = "<group>"; };
+		22255F36D0287713D31B7497 /* CropEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropEditor.swift; sourceTree = "<group>"; };
+		43D9724441BD00C285D26190 /* ShutterCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShutterCameraView.swift; sourceTree = "<group>"; };
+		6DA5EB5E3062ED6F3638132A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E3E2300D50672A5EE7A23A2 /* PageViewerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageViewerScreen.swift; sourceTree = "<group>"; };
+		7708B9F668C48415B5C0E904 /* eScanner.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = eScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		798477CAAD42CBBE7A2FE1D3 /* PageCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageCard.swift; sourceTree = "<group>"; };
+		79A9468FA83263204B5D060B /* PageViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageViewer.swift; sourceTree = "<group>"; };
+		88D915488FEC5AE3FC28E058 /* PageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageRenderer.swift; sourceTree = "<group>"; };
+		B066D127E81A31EA884BBCEF /* escanner */ = {isa = PBXFileReference; lastKnownFileType = folder; name = escanner; path = .; sourceTree = SOURCE_ROOT; };
+		C02131D28C53B468C7798E30 /* ScanPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanPipeline.swift; sourceTree = "<group>"; };
+		D2007402D3F0EA1C7883CDAD /* eScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eScannerApp.swift; sourceTree = "<group>"; };
+		DAFCDE60F625B2458277D7A9 /* DocumentCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentCamera.swift; sourceTree = "<group>"; };
+		E9DBC637C824F914D3C41037 /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BFA8E7D191DA364CB4F1612C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3959FB3EEFFB5470986DAA41 /* ScanEngine in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		121B0059B5EF310BF047CB9A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6DA5EB5E3062ED6F3638132A /* Assets.xcassets */,
+				22255F36D0287713D31B7497 /* CropEditor.swift */,
+				DAFCDE60F625B2458277D7A9 /* DocumentCamera.swift */,
+				D2007402D3F0EA1C7883CDAD /* eScannerApp.swift */,
+				798477CAAD42CBBE7A2FE1D3 /* PageCard.swift */,
+				88D915488FEC5AE3FC28E058 /* PageRenderer.swift */,
+				79A9468FA83263204B5D060B /* PageViewer.swift */,
+				6E3E2300D50672A5EE7A23A2 /* PageViewerScreen.swift */,
+				C02131D28C53B468C7798E30 /* ScanPipeline.swift */,
+				E9DBC637C824F914D3C41037 /* ScanView.swift */,
+				0199F4573F42543FE50A8DD1 /* ShutterCamera.swift */,
+				43D9724441BD00C285D26190 /* ShutterCameraView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		78E9C37A648A7AC2DF5D0489 = {
+			isa = PBXGroup;
+			children = (
+				121B0059B5EF310BF047CB9A /* App */,
+				A2100026CF1A1B1335B8BD88 /* Packages */,
+				EC97658314CDB52A626C195C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2100026CF1A1B1335B8BD88 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				B066D127E81A31EA884BBCEF /* escanner */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		EC97658314CDB52A626C195C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7708B9F668C48415B5C0E904 /* eScanner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BAD6DE063A8BB570C293147F /* eScanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29FB4D8588A76166B795AA18 /* Build configuration list for PBXNativeTarget "eScanner" */;
+			buildPhases = (
+				A419A0AEC59332D2EEF6C8E3 /* Sources */,
+				94A707CAE8229B25F501986A /* Resources */,
+				BFA8E7D191DA364CB4F1612C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = eScanner;
+			packageProductDependencies = (
+				6401E1F996D0C39814567BC5 /* ScanEngine */,
+			);
+			productName = eScanner;
+			productReference = 7708B9F668C48415B5C0E904 /* eScanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		542D17AB1D74107541859197 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BAD6DE063A8BB570C293147F = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D45D29CF67E0049494C0ED32 /* Build configuration list for PBXProject "eScanner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 78E9C37A648A7AC2DF5D0489;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				54D4B80AA06A09A1C0EF9D71 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EC97658314CDB52A626C195C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BAD6DE063A8BB570C293147F /* eScanner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		94A707CAE8229B25F501986A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7D2B0DCF2F4BAF56C643110 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A419A0AEC59332D2EEF6C8E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64B75BF2097689A8AE2A0738 /* CropEditor.swift in Sources */,
+				642BE83253C904FCAFDA7C28 /* DocumentCamera.swift in Sources */,
+				01EEEDF3FA4606EFC3CA6320 /* PageCard.swift in Sources */,
+				B58A1AFACAED98A71E426AED /* PageRenderer.swift in Sources */,
+				DA4EDDFCE74A538440F9685C /* PageViewer.swift in Sources */,
+				BE4FF6DBE3E54F3F216E629C /* PageViewerScreen.swift in Sources */,
+				A33E1476C4857F0CA578972B /* ScanPipeline.swift in Sources */,
+				D6D58A2E1C15100C97F2EC60 /* ScanView.swift in Sources */,
+				54F26FE21DE343AA8524F653 /* ShutterCamera.swift in Sources */,
+				26D8EF7FF1656302293DF4D5 /* ShutterCameraView.swift in Sources */,
+				F80E6548A3DB31909BC2AFD6 /* eScannerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		40A48B5694834967413C8A54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		80DC12020450D5DB47237EA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = eScanner;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to photograph documents you scan. Pages are processed entirely on this device.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saved scans can be added to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photos you choose are processed entirely on this device.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasirdora.escanner;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A03217D69DEAB4D5BD93486F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A662E56D7101401D71B52747 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = eScanner;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to photograph documents you scan. Pages are processed entirely on this device.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saved scans can be added to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photos you choose are processed entirely on this device.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasirdora.escanner;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		29FB4D8588A76166B795AA18 /* Build configuration list for PBXNativeTarget "eScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A662E56D7101401D71B52747 /* Debug */,
+				80DC12020450D5DB47237EA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D45D29CF67E0049494C0ED32 /* Build configuration list for PBXProject "eScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40A48B5694834967413C8A54 /* Debug */,
+				A03217D69DEAB4D5BD93486F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		54D4B80AA06A09A1C0EF9D71 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6401E1F996D0C39814567BC5 /* ScanEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ScanEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 542D17AB1D74107541859197 /* Project object */;
+}
